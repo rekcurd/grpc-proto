@@ -1,6 +1,9 @@
 # drucker-grpc-proto
 Drucker grpc protocol.
 
+## Note
+`descriptor.proto v3.6.1` is downloaded [here](https://raw.githubusercontent.com/google/protobuf/v3.6.1/src/google/protobuf/descriptor.proto)
+
 ## Parent Project
 https://github.com/drucker/drucker-parent
 
